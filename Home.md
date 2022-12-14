@@ -6,3 +6,4 @@
 * [#302](https://github.com/l2-leroi/site-l2/tree/302-home-siga-nos) - Branch: 302-home-siga-nos
 * [#303](https://github.com/l2-leroi/site-l2/tree/303-serviços-outsourcing-consultivo) - Branch: 303-serviços-outsourcing-consultivo
 * [#304](https://github.com/l2-leroi/site-l2/tree/304-serviços-barrinha) - Branch: 304-serviços-barrinha
+* [#312](https://github.com/l2-leroi/site-l2/tree/bug/312) - Branch: bug/312
